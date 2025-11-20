@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21.0.9" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.FormularioController">
+   <children>
+      <AnchorPane layoutY="2.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <ComboBox fx:id="cmbTipo" layoutX="203.0" layoutY="34.0" prefWidth="150.0" promptText="Seleccionar Robot" />
+            <TextField fx:id="txtNombre" layoutX="204.0" layoutY="135.0" promptText="Nombre" />
+            <TextField fx:id="txtValorEnergia" layoutX="204.0" layoutY="188.0" promptText="Valor energia " />
+            <TextField fx:id="txtNumeroSerie" layoutX="204.0" layoutY="83.0" promptText="Numero de serie" />
+            <TextField fx:id="txtCantidadTareas" layoutX="204.0" layoutY="244.0" promptText="Cantidad de tareas" />
+            <TextField fx:id="txtCapacidadCarga" layoutX="204.0" layoutY="244.0" promptText="Capacidad de carga" />
+            <Button fx:id="btnConfirmar" layoutX="110.0" layoutY="306.0" mnemonicParsing="false" onAction="#confirmar" prefHeight="42.0" prefWidth="111.0" text="Confirmar" />
+            <Button fx:id="btnCancelar" layoutX="310.0" layoutY="310.0" mnemonicParsing="false" onAction="#cancelar" prefHeight="42.0" prefWidth="111.0" text="Cancelar" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

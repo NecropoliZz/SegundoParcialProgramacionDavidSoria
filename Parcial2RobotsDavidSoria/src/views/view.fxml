@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21.0.9" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.ViewController">
+   <children>
+      <AnchorPane layoutX="-2.0" layoutY="-1.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <ListView fx:id="ListViewRobots" layoutX="82.0" layoutY="38.0" prefHeight="200.0" prefWidth="437.0" />
+            <Button fx:id="btnAñadir" layoutX="25.0" layoutY="306.0" mnemonicParsing="false" onAction="#añadir" prefHeight="44.0" prefWidth="114.0" text="Añadir" />
+            <Button fx:id="btnModificar" layoutX="173.0" layoutY="306.0" mnemonicParsing="false" onAction="#modificar" prefHeight="44.0" prefWidth="114.0" text="Modificar" />
+            <Button fx:id="btnEliminar" layoutX="332.0" layoutY="306.0" mnemonicParsing="false" onAction="#eliminar" prefHeight="44.0" prefWidth="114.0" text="Eliminar" />
+            <Button fx:id="btnVer" layoutX="479.0" layoutY="306.0" mnemonicParsing="false" onAction="#verEnergiaBaja" prefHeight="44.0" prefWidth="108.0" text="Energia baja" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
